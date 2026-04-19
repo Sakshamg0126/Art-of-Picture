@@ -22,14 +22,6 @@ This project utilizes the **K-Means Clustering** algorithm to analyze pixel data
 
 ---
 
-## 🖥️ Usage
-
-### Running the Web App
-To launch the interactive dashboard:
-```bash
-streamlit run app.py
-```
-
-
 ## 📸 How it Works
-The program treats each pixel as a data point in a 3D RGB space. By applying the K-Means algorithm, it identifies the "centroids" of color clusters, which represent the most dominant shades in the image.
+The program treats each pixel as a data point in a 3D RGB space. By applying the K-Means algorithm, it identifies the "centroids" of color clusters, which represent
+the most dominant shades in the image.
